@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I’m Jayaram.
 
-<!--
-**jayshettybraganza1306/jayshettybraganza1306** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Physics student exploring **physics, math, programming, and scientific computing**.
 
-Here are some ideas to get you started:
+This GitHub is a work in progress. For now, it’s a space for learning, experimenting, and building small projects as I figure things out.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests:
+
+- Physics & mathematical modelling
+- Python and Data visualization
+- Quantum Mechanics and Computing
+- Creating engaging simulations
+- Explaining things until they stop looking scary
+
+## Tools I’m learning:
+
+Python, NumPy, Matplotlib, and LaTeX
+
+## Beyond academics:
+
+I enjoy volleyball, organized learning, and understanding ideas from the ground up.
