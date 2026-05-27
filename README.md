@@ -9,7 +9,9 @@ This GitHub is a work in progress. For now, it’s a space for learning, experim
 - Creating engaging simulations
 - Explaining things until they stop looking scary
 ## Tools I’m learning:
-Python, NumPy, Matplotlib, and LaTeX
+Python, Pandas, NumPy, Matplotlib, Seaborn, SciPy, SymPy, Jupyter Notebooks, LaTeX, Git, and GitHub.
+
+Currently using these to build a stronger foundation in scientific computing, data visualization, and physics/math-focused notebooks.
 
 ## Outside the README:
 
